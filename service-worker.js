@@ -1,4 +1,4 @@
-var cacheName = 'comfuture-visual-novel';
+var cacheName = '-뭐든지ts-두근두근-컴퓨쳐-신입생활';
 
 /* Start the service worker and cache all of the app's content or use the existing one */
 self.addEventListener('install', function (e) {
